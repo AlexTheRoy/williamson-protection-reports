@@ -240,6 +240,79 @@ body{margin:0;}
 :root[data-theme="dark"] .theme-toggle:hover{color:#339fff;border-color:#64748b;}
 :root[data-theme="dark"] .theme-toggle .i-sun{display:block;} :root[data-theme="dark"] .theme-toggle .i-moon{display:none;}
 @media print{ .theme-toggle{display:none !important;} }
+/* Where Quotes and Sales Came From (aid_section.py) */
+.atable{min-width:0;}
+.atable.wide{min-width:640px;}
+.atable th.r,.atable td.r{padding-right:20px;}
+.atable th.r:last-child,.atable td.r:last-child{padding-right:4px;}
+.atable td{padding:13px 0;}
+.atable .big{font-size:17px;}
+.atable td .sub.ts{max-width:300px;margin:4px 0 0 18px;}
+.atable td.r .sub.pk{max-width:none;font-size:12px;white-space:nowrap;}
+@media (max-width:560px){
+  .atable th{font-size:10px;letter-spacing:.04em;}
+  .atable th.r,.atable td.r{padding-right:7px;}
+  .atable td.r .sub.pk{font-size:11px;}
+  .atable .nm{gap:6px;}
+  .atable .big{font-size:15px;}
+  .atable .nm{font-size:13px;}
+  .atable .cc{font-size:14px;}
+  .atable td .sub.ts{margin-left:0;}
+  .atable td .nm .bd{display:none;}
+}
+.atable tr.tot td{border-top:1px solid var(--border-strong);border-bottom:none;}
+.atable tr.muted .nm,.atable tr.muted .big{color:var(--ink-muted);}
+.atable .aidn{font-variant-numeric:tabular-nums;white-space:nowrap;}
+.atable .cc{font-size:15px;font-weight:600;color:var(--ink-soft);font-variant-numeric:tabular-nums;}
+.anote{font-size:13px;color:var(--ink-muted);line-height:1.6;margin-top:16px;}
+.anote b{color:var(--ink);font-weight:600;}
+.astack{display:grid;gap:16px;}
+
+/* month table and related reports */
+.mtable{min-width:560px;}
+.atable th:first-child{padding-right:10px;}
+.mtable td{padding:12px 0;}
+.mtable .big{font-size:16px;}
+.mtable td.na .cc{color:var(--ink-muted);}
+.rel .pstep .h a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--brand-border);}
+.rel .pstep .h a:hover{color:var(--brand-text);}
+
+.atable{min-width:0;}
+.atable.wide{min-width:640px;}
+.atable th.r,.atable td.r{padding-right:20px;}
+.atable th.r:last-child,.atable td.r:last-child{padding-right:4px;}
+.atable td{padding:13px 0;}
+.atable .big{font-size:17px;}
+.atable td .sub.ts{max-width:300px;margin:4px 0 0 18px;}
+.atable td.r .sub.pk{max-width:none;font-size:12px;white-space:nowrap;}
+@media (max-width:560px){
+  .atable th{font-size:10px;letter-spacing:.04em;}
+  .atable th.r,.atable td.r{padding-right:7px;}
+  .atable td.r .sub.pk{font-size:11px;}
+  .atable .nm{gap:6px;}
+  .atable .big{font-size:15px;}
+  .atable .nm{font-size:13px;}
+  .atable .cc{font-size:14px;}
+  .atable td .sub.ts{margin-left:0;}
+  .atable td .nm .bd{display:none;}
+}
+.atable tr.tot td{border-top:1px solid var(--border-strong);border-bottom:none;}
+.atable tr.muted .nm,.atable tr.muted .big{color:var(--ink-muted);}
+.atable .aidn{font-variant-numeric:tabular-nums;white-space:nowrap;}
+.atable .cc{font-size:15px;font-weight:600;color:var(--ink-soft);font-variant-numeric:tabular-nums;}
+.anote{font-size:13px;color:var(--ink-muted);line-height:1.6;margin-top:16px;}
+.anote b{color:var(--ink);font-weight:600;}
+.astack{display:grid;gap:16px;}
+
+/* call-outs and the recommendation box */
+.gapcall{border:1px solid var(--brand-border);border-radius:12px;padding:16px 20px;margin-top:16px;background:linear-gradient(var(--brand-tint),var(--brand-tint)),var(--surface);font-size:14px;line-height:1.6;color:var(--ink);}
+.gapcall b{color:var(--brand-text);} .gapcall p{margin:0 0 8px;} .gapcall p:last-child{margin-bottom:0;}
+.askbox{border:2px solid var(--brand);border-radius:14px;padding:18px 22px;margin-top:16px;background:var(--surface);font-size:14px;line-height:1.6;color:var(--ink);}
+.askbox .ah{font-family:"Sora",system-ui,sans-serif;font-weight:700;font-size:15px;color:var(--brand-text);margin-bottom:8px;letter-spacing:.01em;}
+.askbox p{margin:0 0 8px;} .askbox ul{margin:0 0 10px;padding-left:20px;} .askbox li{margin:0 0 6px;}
+.askbox .am{font-size:13px;color:var(--ink-muted);margin:0;} .askbox b{color:var(--ink);}
+.wtable td{padding:10px 0;}
+.ltable td:first-child{padding-right:16px;}
 </style>
 </head>
 <body>
@@ -253,12 +326,13 @@ body{margin:0;}
     <div class="eb">Performance Review</div>
     <div class="rule"></div>
     <h1>Williamson Protection Group</h1>
-    <div class="who">Prepared for <b>Zac</b><br>Carrollton, TX<br>Auto &middot; Since launch, Aug 3 through Oct 14, 2026</div>
+    <div class="who">Prepared for <b>Zac</b><br>Carrollton, TX<br>Auto &middot; Since launch, Aug 3 through Nov 3, 2026</div>
     <nav aria-label="Report sections">
       <a href="#s1"><span class="ix">01</span>Key Metrics</a>
       <a href="#s2"><span class="ix">02</span>Performance by Source</a>
       <a href="#s3"><span class="ix">03</span>Conversion Funnel</a>
-      <a href="#s4"><span class="ix">04</span>Recommendations</a>
+      <a href="#s4"><span class="ix">04</span>Where Sales Came From</a>
+      <a href="#s5"><span class="ix">05</span>Recommendations</a>
     </nav>
     <div class="foot">GOAL Performance Marketing<br>All conversion metrics calculated based on Leads, not Clicks.</div>
   </aside>
@@ -266,49 +340,53 @@ body{margin:0;}
   <main class="main">
 
     <div class="strip">
-      <div class="f"><span class="l">Reporting period</span><span class="v">Since launch, Aug 3 through Oct 14, 2026</span></div>
+      <div class="f"><span class="l">Reporting period</span><span class="v">Since launch, Aug 3 through Nov 3, 2026</span></div>
       <div class="f"><span class="l">Lines</span><span class="v">Auto</span></div>
-      <div class="f"><span class="l">Lead source</span><span class="v">GOAL branded campaigns</span></div>
+      <div class="f"><span class="l">Lead source</span><span class="v">GOAL branded campaign</span></div>
       <span class="badge">Auto</span>
     </div>
 
     <section class="block" id="s1">
-      <div class="bhead"><span class="ix">01</span><div><h2>Key Metrics</h2><p>Since launch, Aug 3 through Oct 14, 2026</p></div></div>
+      <div class="bhead"><span class="ix">01</span><div><h2>Key Metrics</h2><p>Since launch, Aug 3 through Nov 3, 2026</p></div></div>
       <div class="kgrid">
-        <div class="kc"><div class="v">290</div><div class="k">Leads</div><div class="d">Auto</div></div>
-        <div class="kc"><div class="v">&ndash;</div><div class="k">Contact Rate</div><div class="d">Contacted pixel set up Oct 14</div></div>
-        <div class="kc"><div class="v">9.7%</div><div class="k">Quote Rate</div><div class="d">28 of 290 leads</div></div>
-        <div class="kc hl"><div class="v">$4,384</div><div class="k">CPA</div><div class="d">Cost per sale &middot; 1 sold</div></div>
-        <div class="kc"><div class="v">1</div><div class="k">Policies Sold</div><div class="d">4 X-dates captured</div></div>
-        <div class="kc"><div class="v">37</div><div class="k">Inbound Calls</div><div class="d">Direct from prospects</div></div>
+        <div class="kc"><div class="v">337</div><div class="k">Leads</div><div class="d">Auto &middot; $5,593 spend &middot; 41 inbound calls &middot; 41 callers</div></div>
+        <div class="kc hl"><div class="v">$2,796</div><div class="k">CPA</div><div class="d">$5,592.90 &divide; 2 households sold</div></div>
+        <div class="kc"><div class="v">2</div><div class="k">Households Sold</div><div class="d">1 in your milestone reports &middot; 1 marked Sold in GOAL only</div></div>
+        <div class="kc"><div class="v">0</div><div class="k">Multi-Policy Sales</div><div class="d">Marked Sold - Multi Policy in GOAL &middot; item counts not given, so cost per item is not shown</div></div>
+        <div class="kc"><div class="v">10.7%</div><div class="k">Quote Rate</div><div class="d">36 of 337 leads quoted &middot; 5.6% of quotes sold &middot; $155 per quote</div></div>
+        <div class="kc"><div class="v">27.3%</div><div class="k">Contact Rate</div><div class="d">92 of 337 leads contacted &middot; 3 X-dates on file</div></div>
       </div>
+<div class="askbox"><div class="ah">What we need from you</div><p>Thank you for the Oct 30 milestone report. The latest milestone report is dated Oct 30, so the 5 leads that arrived from Oct 31 to Nov 3 have no status yet. Their results will show once the next report arrives.</p><ul><li><b>Send an updated status file with an Items column.</b> Please cover every GOAL lead since Aug 3, with Milestone, Contacted, Quoted, Sold and X-Date as today, and add Items (policies sold per household) and an Assigned To column. Items lets this report show cost per item, and Assigned To shows results by producer.</li><li><b>Include every lead.</b> 34 leads that arrived by Oct 30 are not in any of your reports (26 of them from August), so they show no status here.</li><li><b>Keep working the open leads.</b> 365 leads are at Attempting Contact with no contact yet, 50 quotes are open, and 4 leads have an X-date on file.</li></ul><p class="am">6 households bought since launch: 2 on Auto and 4 on Home. 5 are marked Sold in your status files (2 of them also in GOAL), and 1 is marked Sold in GOAL only. GOAL's Sold events count 5, one for each sale in your files.</p></div>
+      <div class="gapcall"><p><b>How to read this report.</b> Quotes, contacts, X-dates and sales come from your 3 milestone reports (Oct 6, Oct 14 and Oct 30, 2026), matched to GOAL leads by phone, plus the statuses set on leads in GOAL. They show 56 quoted leads: 53 in your files plus 3 set to Quoted with Contact or Sold in GOAL only. CPA is spend divided by households sold. Cost per item is not shown: no status file has an Items column, and GOAL marks 2 of the 6 sales Sold - Multi Policy (more than one policy, count not given) and 1 Sold - 1 Policy. An Items column in the next status file will add it.</p><p>Auto spend was highest in October ($1,848 of the $5,593). The latest milestone report is dated Oct 30, so the 5 leads that arrived from Oct 31 to Nov 3 have no status yet. Their results will show once the next report arrives.</p><p>Contacted counts leads quoted or sold, marked Contacted, given an X-date, or marked Not Interested in your milestone reports (or quoted or sold in GOAL). Status set counts leads with a milestone or flag in a report, or a GOAL status.</p><p>3 phone numbers sit on more than one GOAL lead, from households that asked again. Each report row counts once, on the latest lead created on or before the report date, and each household counts one sale. Three repeat submissions made in the same second are counted once, as GOAL counts them. GOAL counts 545 leads; its prospect records hold 546, one more August Auto record than GOAL's monthly count, so tables by ad channel, county and ZIP add to that. No sale was set aside as an existing customer: every Sold row is dated after its lead arrived. No report has a Producer or Assigned To column, and the Milestone column holds statuses only, so results by producer are not available yet.</p></div>
     </section>
 
     <section class="block" id="s2">
-      <div class="bhead"><span class="ix">02</span><div><h2>Performance by Source</h2><p>Since launch, Aug 3 through Oct 14, 2026</p></div></div>
+      <div class="bhead"><span class="ix">02</span><div><h2>Performance by Source</h2><p>Since launch, Aug 3 through Nov 3, 2026</p></div></div>
       <div class="split">
         <div class="panel">
           <div class="pt">Lead Mix</div>
           <div class="donut-wrap">
             <div class="donut">
-              <svg viewBox="0 0 42 42" width="180" height="180" role="img" aria-label="Lead mix: Premium Referral 150, Native/Display/Social 2 47, Email 33, Premium Paid Search 2 20, Internal SEO 2 13, Other 27">
+              <svg viewBox="0 0 42 42" width="180" height="180" role="img" aria-label="Lead mix: Premium Referral 155, Native/Display/Social 2 52, Internal SEO 37, Email 34, Premium Paid Search 2 22, Internal SEO 2 14, Other 23">
                 <circle class="track" cx="21" cy="21" r="15.915" fill="none" stroke-width="6"></circle>
-                <circle class="seg" cx="21" cy="21" r="15.915" fill="none" stroke="var(--s1)" stroke-width="6" stroke-dasharray="0 100" data-dash="51.7" transform="rotate(-90 21 21)"></circle>
-                <circle class="seg" cx="21" cy="21" r="15.915" fill="none" stroke="var(--s2)" stroke-width="6" stroke-dasharray="0 100" data-dash="16.2" data-offset="51.7" transform="rotate(-90 21 21)"></circle>
-                <circle class="seg" cx="21" cy="21" r="15.915" fill="none" stroke="var(--s3)" stroke-width="6" stroke-dasharray="0 100" data-dash="11.4" data-offset="67.9" transform="rotate(-90 21 21)"></circle>
-                <circle class="seg" cx="21" cy="21" r="15.915" fill="none" stroke="var(--s4)" stroke-width="6" stroke-dasharray="0 100" data-dash="6.9" data-offset="79.3" transform="rotate(-90 21 21)"></circle>
-                <circle class="seg" cx="21" cy="21" r="15.915" fill="none" stroke="var(--s5)" stroke-width="6" stroke-dasharray="0 100" data-dash="4.5" data-offset="86.2" transform="rotate(-90 21 21)"></circle>
-                <circle class="seg" cx="21" cy="21" r="15.915" fill="none" stroke="var(--s6)" stroke-width="6" stroke-dasharray="0 100" data-dash="9.3" data-offset="90.7" transform="rotate(-90 21 21)"></circle>
+                <circle class="seg" cx="21" cy="21" r="15.915" fill="none" stroke="var(--s1)" stroke-width="6" stroke-dasharray="0 100" data-dash="46.0" transform="rotate(-90 21 21)"></circle>
+                <circle class="seg" cx="21" cy="21" r="15.915" fill="none" stroke="var(--s2)" stroke-width="6" stroke-dasharray="0 100" data-dash="15.4" data-offset="46.0" transform="rotate(-90 21 21)"></circle>
+                <circle class="seg" cx="21" cy="21" r="15.915" fill="none" stroke="var(--s3)" stroke-width="6" stroke-dasharray="0 100" data-dash="11.0" data-offset="61.4" transform="rotate(-90 21 21)"></circle>
+                <circle class="seg" cx="21" cy="21" r="15.915" fill="none" stroke="var(--s4)" stroke-width="6" stroke-dasharray="0 100" data-dash="10.1" data-offset="72.4" transform="rotate(-90 21 21)"></circle>
+                <circle class="seg" cx="21" cy="21" r="15.915" fill="none" stroke="var(--s5)" stroke-width="6" stroke-dasharray="0 100" data-dash="6.5" data-offset="82.5" transform="rotate(-90 21 21)"></circle>
+                <circle class="seg" cx="21" cy="21" r="15.915" fill="none" stroke="var(--s6)" stroke-width="6" stroke-dasharray="0 100" data-dash="4.2" data-offset="89.0" transform="rotate(-90 21 21)"></circle>
+                <circle class="seg" cx="21" cy="21" r="15.915" fill="none" stroke="var(--s7)" stroke-width="6" stroke-dasharray="0 100" data-dash="6.8" data-offset="93.2" transform="rotate(-90 21 21)"></circle>
               </svg>
-              <div class="center"><div class="n">290</div><div class="l">leads</div></div>
+              <div class="center"><div class="n">337</div><div class="l">leads</div></div>
             </div>
             <div class="legend">
-              <div class="li"><span class="sw" style="background:var(--s1)"></span><span class="nm">Premium Referral</span><span class="vl">150</span></div>
-              <div class="li"><span class="sw" style="background:var(--s2)"></span><span class="nm">Native/Display/Social 2</span><span class="vl">47</span></div>
-              <div class="li"><span class="sw" style="background:var(--s3)"></span><span class="nm">Email</span><span class="vl">33</span></div>
-              <div class="li"><span class="sw" style="background:var(--s4)"></span><span class="nm">Premium Paid Search 2</span><span class="vl">20</span></div>
-              <div class="li"><span class="sw" style="background:var(--s5)"></span><span class="nm">Internal SEO 2</span><span class="vl">13</span></div>
-              <div class="li"><span class="sw" style="background:var(--s6)"></span><span class="nm">Other</span><span class="vl">27</span></div>
+              <div class="li"><span class="sw" style="background:var(--s1)"></span><span class="nm">Premium Referral</span><span class="vl">155</span></div>
+              <div class="li"><span class="sw" style="background:var(--s2)"></span><span class="nm">Native/Display/Social 2</span><span class="vl">52</span></div>
+              <div class="li"><span class="sw" style="background:var(--s3)"></span><span class="nm">Internal SEO</span><span class="vl">37</span></div>
+              <div class="li"><span class="sw" style="background:var(--s4)"></span><span class="nm">Email</span><span class="vl">34</span></div>
+              <div class="li"><span class="sw" style="background:var(--s5)"></span><span class="nm">Premium Paid Search 2</span><span class="vl">22</span></div>
+              <div class="li"><span class="sw" style="background:var(--s6)"></span><span class="nm">Internal SEO 2</span><span class="vl">14</span></div>
+              <div class="li"><span class="sw" style="background:var(--s7)"></span><span class="nm">Other</span><span class="vl">23</span></div>
             </div>
           </div>
         </div>
@@ -317,73 +395,240 @@ body{margin:0;}
             <thead><tr><th>Source</th><th class="r">Leads</th><th class="r">Calls</th><th>Notes</th></tr></thead>
             <tbody>
               <tr>
-                <td><div class="nm"><span class="bd" style="background:var(--s1)"></span>Premium Referral</div><span class="tag blue">Primary</span></td>
-                <td class="r"><span class="big">150</span></td>
-                <td class="r"><span class="big">18</span></td>
-                <td><div class="sub">52% of leads. 15 quoted (10.0%), no sales yet.</div></td>
+                <td><div class="nm"><span class="bd" style="background:var(--s1)"></span>Premium Referral</div><span class="tag blue">Most leads</span></td>
+                <td class="r"><span class="big">155</span></td>
+                <td class="r"><span class="big">19</span></td>
+                <td><div class="sub">46% of leads, $2,238 spend. No sale yet. 16 quoted (10.3%). Leads by month: Aug 55, Sep 74, Oct 24, Nov 2.</div></td>
               </tr>
               <tr>
                 <td><div class="nm"><span class="bd" style="background:var(--s2)"></span>Native/Display/Social 2</div></td>
-                <td class="r"><span class="big">47</span></td>
-                <td class="r"><span class="big">5</span></td>
-                <td><div class="sub">16% of leads. 6 quoted (12.8%), no sales yet.</div></td>
+                <td class="r"><span class="big">52</span></td>
+                <td class="r"><span class="big">7</span></td>
+                <td><div class="sub">15% of leads, $828 spend. No sale yet. 4 quoted (7.7%). Leads by month: Aug 23, Sep 16, Oct 12, Nov 1.</div></td>
               </tr>
               <tr>
-                <td><div class="nm"><span class="bd" style="background:var(--s3)"></span>Email</div></td>
-                <td class="r"><span class="big">33</span></td>
+                <td><div class="nm"><span class="bd" style="background:var(--s3)"></span>Internal SEO</div></td>
+                <td class="r"><span class="big">37</span></td>
+                <td class="r"><span class="big">2</span></td>
+                <td><div class="sub">11% of leads, $1,200 spend. No sale yet. 6 quoted (16.2%). Leads by month: Sep 1, Oct 35, Nov 1.</div></td>
+              </tr>
+              <tr>
+                <td><div class="nm"><span class="bd" style="background:var(--s4)"></span>Email</div><span class="tag blue">Sale</span></td>
+                <td class="r"><span class="big">34</span></td>
                 <td class="r"><span class="big">4</span></td>
-                <td><div class="sub">11% of leads. 3 quoted (9.1%), 1 sold. CPA $432.</div></td>
+                <td><div class="sub">10% of leads, $442 spend. 1 sale, CPA $442. 4 quoted (11.8%). Leads by month: Aug 24, Sep 9, Oct 1.</div></td>
               </tr>
               <tr>
-                <td><div class="nm"><span class="bd" style="background:var(--s4)"></span>Premium Paid Search 2</div></td>
-                <td class="r"><span class="big">20</span></td>
+                <td><div class="nm"><span class="bd" style="background:var(--s5)"></span>Premium Paid Search 2</div></td>
+                <td class="r"><span class="big">22</span></td>
                 <td class="r"><span class="big">4</span></td>
-                <td><div class="sub">7% of leads. 2 quoted (10.0%), no sales yet.</div></td>
+                <td><div class="sub">7% of leads, $263 spend. No sale yet. 2 quoted (9.1%). Leads by month: Aug 12, Sep 6, Oct 3, Nov 1.</div></td>
               </tr>
               <tr>
-                <td><div class="nm"><span class="bd" style="background:var(--s5)"></span>Internal SEO 2</div></td>
-                <td class="r"><span class="big">13</span></td>
+                <td><div class="nm"><span class="bd" style="background:var(--s6)"></span>Internal SEO 2</div><span class="tag blue">Sale</span></td>
+                <td class="r"><span class="big">14</span></td>
                 <td class="r"><span class="big">3</span></td>
-                <td><div class="sub">4% of leads. 1 quoted (7.7%), no sales yet.</div></td>
+                <td><div class="sub">4% of leads, $184 spend. 1 sale, CPA $184. 2 quoted (14.3%). Leads by month: Aug 8, Sep 4, Oct 2.</div></td>
               </tr>
               <tr>
-                <td><div class="nm"><span class="bd" style="background:var(--s6)"></span>Other</div></td>
-                <td class="r"><span class="big">27</span></td>
-                <td class="r"><span class="big">3</span></td>
-                <td><div class="sub">9% of leads. Six smaller sources (Internal SEO, Premium Email C, Premium Paid Search 3, 5C and 6, Native/Display/Social): 27 leads, 1 quote.</div></td>
+                <td><div class="nm"><span class="bd" style="background:var(--s7)"></span>Other</div></td>
+                <td class="r"><span class="big">23</span></td>
+                <td class="r"><span class="big">2</span></td>
+                <td><div class="sub">7% of leads, $437 spend. No sale yet. 6 smaller sources: Premium Paid Search 5C (7), Premium Email C (6), Premium Paid Search 6 (4), Premium Paid Search 3 (4), Native/Display/Social (1), Premium Email (1).</div></td>
               </tr>
             </tbody>
           </table>
+          <div class="sub" style="max-width:none;margin-top:14px">Leads, spend and inbound calls are GOAL source totals for Aug 3 through Nov 3, 2026. Sales and quotes by source: each sold or quoted prospect was traced to the source of its original lead (all 2 sales and 36 quotes). GOAL's own events show 37 quoted and 1 sold on Auto.</div>
         </div>
       </div>
     </section>
 
     <section class="block" id="s3">
-      <div class="bhead"><span class="ix">03</span><div><h2>Conversion Funnel</h2><p>Since launch, Aug 3 through Oct 14, 2026</p></div></div>
+      <div class="bhead"><span class="ix">03</span><div><h2>Conversion Funnel</h2><p>Since launch, Aug 3 through Nov 3, 2026</p></div></div>
       <div class="fpanel">
-        <div class="fstep"><div class="lab">Your ad shown<small>impressions</small></div><div class="fbar"><i class="pre" data-w="100">1,833</i></div><div class="pct"><b>100%</b></div></div>
-        <div class="fstep"><div class="lab">Clicks<small>to your page</small></div><div class="fbar"><i class="pre" data-w="83">419</i></div><div class="pct"><b>22.9%</b><span>of impressions</span></div></div>
+        <div class="fstep"><div class="lab">Clicks<small>to your page</small></div><div class="fbar"><i class="pre" data-w="100">488</i></div><div class="pct"><b>100%</b></div></div>
         <div class="fdiv">Conversion funnel &middot; rates based on Leads</div>
-        <div class="fstep"><div class="lab">Leads<small>submitted</small></div><div class="fbar"><i class="cv" data-w="78">290</i></div><div class="pct"><b>69.2%</b><span>of clicks</span></div></div>
-        <div class="fstep"><div class="lab">Contacted<small>reached</small></div><div class="fbar"><i class="pre" data-w="0"></i></div><div class="pct"><b>&ndash;</b><span>set up Oct 14</span></div></div>
-        <div class="fstep"><div class="lab">Quotes<small>presented</small></div><div class="fbar"><i class="cv" data-w="51">28</i></div><div class="pct"><b>9.7%</b><span>of leads</span></div></div>
-        <div class="fstep"><div class="lab">Sales<small>policies sold</small></div><div class="fbar"><i class="cv end" data-w="12">1</i></div><div class="pct"><b>0.3%</b><span>of leads</span></div></div>
-        <div class="fnote">Contact rate shows a dash because the Contacted pixel was set up Oct 14 and will fill in from here. Quote rate <b>9.7%</b> (28 of 290 leads). Lead to sale <b>0.3%</b> (1 of 290). CPA <b>$4,384</b>.</div>
+        <div class="fstep"><div class="lab">Leads<small>submitted</small></div><div class="fbar"><i class="cv" data-w="84">337</i></div><div class="pct"><b>69.1%</b><span>of clicks</span></div></div>
+        <div class="fstep"><div class="lab">Status set<small>worked</small></div><div class="fbar"><i class="cv" data-w="82">309</i></div><div class="pct"><b>91.7%</b><span>of leads</span></div></div>
+        <div class="fstep"><div class="lab">Contacted<small>reached</small></div><div class="fbar"><i class="cv" data-w="31">92</i></div><div class="pct"><b>27.3%</b><span>of leads</span></div></div>
+        <div class="fstep"><div class="lab">Quoted<small>quote presented</small></div><div class="fbar"><i class="cv" data-w="18">36</i></div><div class="pct"><b>10.7%</b><span>of leads</span></div></div>
+        <div class="fstep"><div class="lab">Sales<small>households sold</small></div><div class="fbar"><i class="cv end" data-w="14">2</i></div><div class="pct"><b>0.6%</b><span>of leads</span></div></div>
+        <div class="fnote">GOAL delivered <b>337</b> leads from 488 clicks (69.1%). 309 have a status set in your milestone reports or GOAL; they show <b>92</b> contacted, <b>36</b> quoted (10.7% of leads) and <b>2</b> households sold. 217 leads are at Attempting Contact with no contact yet, 47 are marked Not Interested, 3 have an X-date on file, and 29 have no status yet. CPA <b>$2,796</b> ($5,592.90 &divide; 2); cost per quote $155 (36 quotes). GOAL's own events show 37 quoted, 1 sold and 86 contacted on Auto. They are counted from your uploads; the counts here are leads, each counted once.</div>
       </div>
+      <div class="panel tscroll" style="margin-top:16px">
+          <div class="pt">By month the lead arrived</div>
+          <table class="ltable atable mtable">
+            <thead><tr><th>Month</th><th class="r">Leads</th><th class="r">Spend</th><th class="r">Contacted</th><th class="r">Quoted</th><th class="r">Sold</th><th class="r">Quote rate</th><th class="r">CPA</th></tr></thead>
+            <tbody>
+              <tr>
+                <td><div class="nm">Aug 3 to 31</div></td>
+                <td class="r"><span class="big">131</span></td>
+                <td class="r"><span class="cc">$1,720</span></td>
+                <td class="r"><span class="cc">28</span></td>
+                <td class="r"><span class="cc">7</span></td>
+                <td class="r"><span class="cc">1</span></td>
+                <td class="r"><span class="cc">5.3%</span></td>
+                <td class="r"><span class="cc">$1,720</span></td>
+              </tr>
+              <tr>
+                <td><div class="nm">Sep 1 to 30</div></td>
+                <td class="r"><span class="big">115</span></td>
+                <td class="r"><span class="cc">$1,845</span></td>
+                <td class="r"><span class="cc">32</span></td>
+                <td class="r"><span class="cc">16</span></td>
+                <td class="r"><span class="cc">1</span></td>
+                <td class="r"><span class="cc">13.9%</span></td>
+                <td class="r"><span class="cc">$1,845</span></td>
+              </tr>
+              <tr>
+                <td><div class="nm">Oct 1 to 31</div></td>
+                <td class="r"><span class="big">86</span></td>
+                <td class="r"><span class="cc">$1,848</span></td>
+                <td class="r"><span class="cc">32</span></td>
+                <td class="r"><span class="cc">13</span></td>
+                <td class="r"><span class="cc">-</span></td>
+                <td class="r"><span class="cc">15.1%</span></td>
+                <td class="r"><span class="cc">-</span></td>
+              </tr>
+              <tr>
+                <td><div class="nm">Nov 1 to 3</div></td>
+                <td class="r"><span class="big">5</span></td>
+                <td class="r"><span class="cc">$180</span></td>
+                <td class="r"><span class="cc">-</span></td>
+                <td class="r"><span class="cc">-</span></td>
+                <td class="r"><span class="cc">-</span></td>
+                <td class="r"><span class="cc">0.0%</span></td>
+                <td class="r"><span class="cc">-</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      <div class="anote">Leads and spend are GOAL monthly counts. Contacted, quoted and sold are counted in the month the lead arrived, and CPA is that month's spend divided by its households sold. August runs from the first lead on Aug 3, and November is Nov 1 to 3. The latest milestone report is dated Oct 30, so the 5 leads that arrived from Oct 31 to Nov 3 have no status yet. Their results will show once the next report arrives.</div>
     </section>
 
-    <section class="block" id="s4" style="margin-bottom:0;">
-      <div class="bhead"><span class="ix">04</span><div><h2>Recommendations</h2><p>Next review period</p></div></div>
+    <section class="block" id="s4">
+      <div class="bhead"><span class="ix">04</span><div><h2>Where Quotes and Sales Came From: Ad Channel and Traffic Tier</h2><p>Quoted and sold prospects by the ad channel (Aid) of the lead; sales by traffic tier &middot; Since launch, Aug 3 through Nov 3, 2026</p></div></div>
+      <div class="astack">
+        <div class="panel tscroll">
+          <div class="pt">Quotes and sales by ad channel (Aid)</div>
+          <table class="ltable atable">
+            <thead><tr><th>Ad channel &middot; traffic tier</th><th class="r">Leads</th><th class="r">Contacted</th><th class="r">Quoted</th><th class="r">Sold</th></tr></thead>
+            <tbody>
+              <tr>
+                <td><div class="nm"><span class="bd" style="background:var(--s1)"></span><span class="aidn">Aid 2144</span></div><div class="sub ts">Email</div></td>
+                <td class="r"><span class="cc">25</span></td>
+                <td class="r"><span class="cc">9</span></td>
+                <td class="r"><span class="cc">4</span></td>
+                <td class="r"><span class="big">1</span></td>
+              </tr>
+              <tr>
+                <td><div class="nm"><span class="bd" style="background:var(--s2)"></span><span class="aidn">Aid 113784</span></div><div class="sub ts">Internal SEO 2, Email (sampled)</div></td>
+                <td class="r"><span class="cc">8</span></td>
+                <td class="r"><span class="cc">1</span></td>
+                <td class="r"><span class="cc">1</span></td>
+                <td class="r"><span class="big">1</span></td>
+              </tr>
+              <tr>
+                <td><div class="nm"><span class="bd" style="background:var(--s3)"></span><span class="aidn">Aid 113974</span></div><div class="sub ts">Premium Referral</div></td>
+                <td class="r"><span class="cc">38</span></td>
+                <td class="r"><span class="cc">11</span></td>
+                <td class="r"><span class="cc">7</span></td>
+                <td class="r"><span class="big">-</span></td>
+              </tr>
+              <tr>
+                <td><div class="nm"><span class="bd" style="background:var(--s4)"></span><span class="aidn">Aid 74</span></div><div class="sub ts">Internal SEO</div></td>
+                <td class="r"><span class="cc">37</span></td>
+                <td class="r"><span class="cc">16</span></td>
+                <td class="r"><span class="cc">6</span></td>
+                <td class="r"><span class="big">-</span></td>
+              </tr>
+              <tr>
+                <td><div class="nm"><span class="bd" style="background:var(--s5)"></span><span class="aidn">Aid 116130</span></div><div class="sub ts">Native/Display/Social 2</div></td>
+                <td class="r"><span class="cc">36</span></td>
+                <td class="r"><span class="cc">8</span></td>
+                <td class="r"><span class="cc">4</span></td>
+                <td class="r"><span class="big">-</span></td>
+              </tr>
+              <tr>
+                <td><div class="nm"><span class="bd" style="background:var(--s6)"></span><span class="aidn">Aid 3460</span></div><div class="sub ts">Premium Referral, Tier 3 (sampled)</div></td>
+                <td class="r"><span class="cc">30</span></td>
+                <td class="r"><span class="cc">10</span></td>
+                <td class="r"><span class="cc">4</span></td>
+                <td class="r"><span class="big">-</span></td>
+              </tr>
+              <tr>
+                <td><div class="nm"><span class="bd" style="background:var(--s5)"></span>7 more ad channels</div><div class="sub ts">Fewer than 3 quotes each, no sale</div></td>
+                <td class="r"><span class="cc">86</span></td>
+                <td class="r"><span class="cc">23</span></td>
+                <td class="r"><span class="cc">10</span></td>
+                <td class="r"><span class="big">-</span></td>
+              </tr>
+              <tr>
+                <td><div class="nm"><span class="bd" style="background:var(--s7)"></span>All other channels</div><div class="sub ts">30 ad channels with no quote yet</div></td>
+                <td class="r"><span class="cc">78</span></td>
+                <td class="r"><span class="cc">14</span></td>
+                <td class="r"><span class="cc">-</span></td>
+                <td class="r"><span class="big">-</span></td>
+              </tr>
+              <tr class="tot">
+                <td><div class="nm">Total</div><div class="sub ts">43 ad channels</div></td>
+                <td class="r"><span class="cc">338</span></td>
+                <td class="r"><span class="cc">92</span></td>
+                <td class="r"><span class="cc">36</span></td>
+                <td class="r"><span class="big">2</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="panel tscroll">
+          <div class="pt">Sales by traffic tier</div>
+          <table class="ltable atable">
+            <thead><tr><th>Traffic tier</th><th class="r">Sold</th><th class="r">Leads</th><th class="r">Spend</th><th class="r">CPA</th></tr></thead>
+            <tbody>
+              <tr>
+                <td><div class="nm"><span class="bd" style="background:var(--s1)"></span>Email</div><div class="sub ts">1 ad channel</div></td>
+                <td class="r"><span class="big">1</span></td>
+                <td class="r"><span class="cc">34</span></td>
+                <td class="r"><span class="cc">$442</span></td>
+                <td class="r"><span class="cc">$442</span></td>
+              </tr>
+              <tr>
+                <td><div class="nm"><span class="bd" style="background:var(--s2)"></span>Internal SEO 2</div><div class="sub ts">1 ad channel</div></td>
+                <td class="r"><span class="big">1</span></td>
+                <td class="r"><span class="cc">14</span></td>
+                <td class="r"><span class="cc">$184</span></td>
+                <td class="r"><span class="cc">$184</span></td>
+              </tr>
+              <tr class="tot">
+                <td><div class="nm">Total</div><div class="sub ts">2 traffic tiers</div></td>
+                <td class="r"><span class="big">2</span></td>
+                <td class="r"><span class="cc">337</span></td>
+                <td class="r"><span class="cc">$5,593</span></td>
+                <td class="r"><span class="cc">$2,796</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="anote"><b>All 2</b> sales on Auto were traced to the traffic tier of their original lead, and every sale is counted under the ad channel (Aid) on its prospect record. Leads, contacts and quotes by ad channel come from the prospect records, your files and GOAL statuses. A channel's tier comes from its traced sales and quotes; where a channel has neither, its tier comes from a sample of its leads and is marked "(sampled)". One ad channel can run in more than one tier. Leads, spend and CPA in the tier table are the GOAL source's totals on Auto since launch. Spend by ad channel is not available, so the ad channel table compares outcomes, not cost. Ad channel tables count the 546 prospect records. Sales: Aug 14 lead on Aid 113784 (Internal SEO 2); Sep 8 lead on Aid 2144 (Email).</div>
+      <div class="gapcall"><p><b>Ad channels with the fewest quotes and binds.</b> The <a href="Williamson-Monthly-Sales-by-Source-11-04-26.html" style="color:var(--brand-text);font-weight:600">Monthly Sales by Source and Aid</a> report ranks the ad channels with many leads and few or no quotes or binds. Nothing has been changed at the ad channel level.</p></div>
+    </section>
+
+    <section class="block" id="s5" style="margin-bottom:0;">
+      <div class="bhead"><span class="ix">05</span><div><h2>Recommendations</h2><p>Next review period</p></div></div>
       <div class="plan">
-        <div class="pstep"><div class="num">1</div><div><div class="h">Lower the Bid on Premium Referral<span class="tag blue">GOAL</span></div><div class="b">A 10% bid decrease, revisited at the next review. It stays the largest source. Daily limits stay where they are.</div><div class="m"><b>Metric behind it:</b> 150 leads (52%) and $2,160 (49% of Auto spend), 15 quotes (10.0%) and no sales yet.</div></div></div>
-        <div class="pstep"><div class="num">2</div><div><div class="h">Raise the Bid on Email<span class="tag blue">GOAL</span></div><div class="b">A 10% bid increase. Daily limits stay where they are.</div><div class="m"><b>Metric behind it:</b> Email produced the only Auto sale: 33 leads, 3 quotes and 1 policy at a $432 CPA.</div></div></div>
-        <div class="pstep"><div class="num">3</div><div><div class="h">Respond to New Leads Within 5 Minutes<span class="tag neutral">Agency</span></div><div class="b">Make new leads the first task in the queue and send a text after any missed call.</div><div class="m"><b>Metric behind it:</b> Auto quote rate is 9.7% (28 of 290 leads).</div></div></div>
-        <div class="pstep"><div class="num">4</div><div><div class="h">Work Every Lead Across 30 Days<span class="tag neutral">Agency</span></div><div class="b">Contact frequency by week, across phone, text, and email:</div>
-          <div class="cad"><div class="c"><div class="w">Week 1</div><div class="n">3+/day</div><div class="s">all channels</div></div><div class="c"><div class="w">Week 2</div><div class="n">2+/day</div><div class="s">all channels</div></div><div class="c"><div class="w">Weeks 3&ndash;4</div><div class="n">every 2&ndash;3 days</div><div class="s">all channels</div></div></div><div class="m"><b>Metric behind it:</b> 262 of 290 Auto leads (90%) have no recorded quote.</div></div></div>
+        <div class="pstep"><div class="num">1</div><div><div class="h">Raise the Bid on Tier 1 and Tier 3 (Home)<span class="tag blue">GOAL</span></div><div class="b">About a 10% bid increase on Tier 1 and Tier 3 on Home, the sources behind all four Home sales, each at a CPA below the Home average. Home leads went from 91 in August and 88 in September to 29 in October, with none Nov 1 to 3, so this also aims to rebuild Home volume. Daily limits stay where they are.</div><div class="m"><b>Metric behind it:</b> Tier 1: 84 leads, $1,566, 7 quoted, 2 sales (CPA $783). Tier 3: 110 leads, $2,051, 11 quoted, 2 sales (CPA $1,025). Home overall CPA $1,107.</div></div></div>
+        <div class="pstep"><div class="num">2</div><div><div class="h">Raise the Bid on Email and Internal SEO 2 (Auto)<span class="tag blue">GOAL</span></div><div class="b">About a 10% bid increase on Email and Internal SEO 2 on Auto, the two Auto sources with a sale traced to them. Both have sent few leads since September, so this aims to bring more of them. One sale each is a starting read only. Daily limits stay where they are.</div><div class="m"><b>Metric behind it:</b> Email: 34 leads, $442, 4 quoted, 1 sale (CPA $442); 1 lead in October. Internal SEO 2: 14 leads, $184, 2 quoted, 1 sale (CPA $184). Auto overall CPA $2,796.</div></div></div>
+        <div class="pstep"><div class="num">3</div><div><div class="h">Hold Premium Referral, Internal SEO and Native/Display/Social 2<span class="tag blue">GOAL</span></div><div class="b">These three bring most Auto leads and quotes but no sale yet. Premium Referral has the most Auto quotes, and Internal SEO only began sending leads in October, so all three stay at their current settings while their quotes are worked. Daily limits stay where they are.</div><div class="m"><b>Metric behind it:</b> Premium Referral: 155 of 337 Auto leads, $2,238, 16 quoted. Internal SEO: 37 Auto leads, $1,200, 6 quoted, 35 of them in October. Native/Display/Social 2: 52 leads, $828, 4 quoted.</div></div></div>
+        <div class="pstep"><div class="num">4</div><div><div class="h">Send an Updated Status File, With Items and Assigned To<span class="tag neutral">Agency</span></div><div class="b">Please send a status file covering every GOAL lead since Aug 3, with the same Milestone, Contacted, Quoted, Sold and X-Date columns, plus Items and Assigned To. Items lets this report show cost per item, and Assigned To lets it show results by producer.</div><div class="m"><b>Metric behind it:</b> 3 reports so far, Oct 6 to Oct 30. 34 leads that arrived by Oct 30 are not in any of your reports (26 of them from August), so they show no status here. The latest milestone report is dated Oct 30, so the 5 leads that arrived from Oct 31 to Nov 3 have no status yet. Their results will show once the next report arrives.</div></div></div>
+        <div class="pstep"><div class="num">5</div><div><div class="h">Work the Open Quotes and Attempts<span class="tag neutral">Agency</span></div><div class="b">Call back each quoted prospect who has not bought, and make another attempt on each lead at Attempting Contact, at a different time of day and by text as well as phone. Leads marked Not Interested are left off.</div><div class="m"><b>Metric behind it:</b> 365 leads are at Attempting Contact with no contact yet, 50 quotes are open, and 4 leads have an X-date on file. 64 leads are marked Not Interested.</div></div></div>
+        <div class="pstep"><div class="num">6</div><div><div class="h">Requote Every X-Date Before It Renews<span class="tag neutral">Agency</span></div><div class="b">Set a reminder for each recorded X-date and requote the household three to four weeks before it renews, and record an X-date whenever a caller ends on price.</div><div class="m"><b>Metric behind it:</b> 4 leads have an X-date in your reports, against 56 quoted and 6 households sold.</div></div></div>
+        <div class="pstep"><div class="num">7</div><div><div class="h">Ask Auto Homeowners About Home<span class="tag neutral">Agency</span></div><div class="b">Ask each Auto prospect who owns a home whether they would like a home quote too, and each Home prospect about their auto, so more households bundle.</div><div class="m"><b>Metric behind it:</b> 115 of the 338 Auto records say they own their home; 12 of them were quoted and 1 bought. GOAL marks 2 of the 6 sales Sold - Multi Policy.</div></div></div>
+        <div class="pstep"><div class="num">8</div><div><div class="h">Geography: For Discussion<span class="tag amber">For discussion</span></div><div class="b">We can look at where quotes and sales are coming from together and decide whether any area should get more or less focus. No geo-targeting changes have been made.</div><div class="m"><b>Metric behind it:</b> Dallas-Fort Worth sent 185 leads with 18 quotes and 3 sales; the Austin area 45 leads, 6 quotes and 2 sales; the San Antonio area 53 leads and 5 quotes; the Houston area 22 leads and 2 quotes; the rest of Texas 241 leads, 25 quotes and 1 sale. The Source and ZIP Sales report has every county and ZIP.</div></div></div>
       </div>
     </section>
 
-    <div class="mfoot"><span>All conversion metrics calculated based on Leads, not Clicks.</span><span>GOAL &middot; Since launch, Aug 3 through Oct 14, 2026</span></div>
+    <div class="mfoot"><span>All conversion metrics calculated based on Leads, not Clicks.</span><span>GOAL &middot; Since launch, Aug 3 through Nov 3, 2026</span></div>
 
   </main>
 </div>
