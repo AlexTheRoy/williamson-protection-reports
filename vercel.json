@@ -2,20 +2,142 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/Williamson-Campaign-Overview-Since-Launch-10-12-26",
+      "destination": "/Williamson-Campaign-Overview-Since-Launch-11-12-26",
+      "permanent": false
+    },
+    {
+      "source": "/Williamson-Campaign-Overview-Since-Launch-10-12-26.html",
+      "destination": "/Williamson-Campaign-Overview-Since-Launch-11-12-26",
+      "permanent": false
+    },
+    {
+      "source": "/Williamson-Campaign-Overview-Since-Launch-11-04-26",
+      "destination": "/Williamson-Campaign-Overview-Since-Launch-11-12-26",
+      "permanent": false
+    },
+    {
+      "source": "/Williamson-Campaign-Overview-Since-Launch-11-04-26.html",
+      "destination": "/Williamson-Campaign-Overview-Since-Launch-11-12-26",
+      "permanent": false
+    },
+    {
+      "source": "/Williamson-Auto-Campaign-Performance-Since-Launch-10-12-26",
+      "destination": "/Williamson-Auto-Campaign-Performance-Since-Launch-11-12-26",
+      "permanent": false
+    },
+    {
+      "source": "/Williamson-Auto-Campaign-Performance-Since-Launch-10-12-26.html",
+      "destination": "/Williamson-Auto-Campaign-Performance-Since-Launch-11-12-26",
+      "permanent": false
+    },
+    {
+      "source": "/Williamson-Auto-Campaign-Performance-Since-Launch-11-04-26",
+      "destination": "/Williamson-Auto-Campaign-Performance-Since-Launch-11-12-26",
+      "permanent": false
+    },
+    {
+      "source": "/Williamson-Auto-Campaign-Performance-Since-Launch-11-04-26.html",
+      "destination": "/Williamson-Auto-Campaign-Performance-Since-Launch-11-12-26",
+      "permanent": false
+    },
+    {
+      "source": "/Williamson-Home-Campaign-Performance-Since-Launch-10-12-26",
+      "destination": "/Williamson-Home-Campaign-Performance-Since-Launch-11-12-26",
+      "permanent": false
+    },
+    {
+      "source": "/Williamson-Home-Campaign-Performance-Since-Launch-10-12-26.html",
+      "destination": "/Williamson-Home-Campaign-Performance-Since-Launch-11-12-26",
+      "permanent": false
+    },
+    {
+      "source": "/Williamson-Home-Campaign-Performance-Since-Launch-11-04-26",
+      "destination": "/Williamson-Home-Campaign-Performance-Since-Launch-11-12-26",
+      "permanent": false
+    },
+    {
+      "source": "/Williamson-Home-Campaign-Performance-Since-Launch-11-04-26.html",
+      "destination": "/Williamson-Home-Campaign-Performance-Since-Launch-11-12-26",
+      "permanent": false
+    },
+    {
+      "source": "/Williamson-Inbound-Call-Review-10-14-26",
+      "destination": "/Williamson-Inbound-Call-Review-11-12-26",
+      "permanent": false
+    },
+    {
+      "source": "/Williamson-Inbound-Call-Review-10-14-26.html",
+      "destination": "/Williamson-Inbound-Call-Review-11-12-26",
+      "permanent": false
+    },
+    {
+      "source": "/Williamson-Inbound-Call-Review-11-04-26",
+      "destination": "/Williamson-Inbound-Call-Review-11-12-26",
+      "permanent": false
+    },
+    {
+      "source": "/Williamson-Inbound-Call-Review-11-04-26.html",
+      "destination": "/Williamson-Inbound-Call-Review-11-12-26",
+      "permanent": false
+    },
+    {
+      "source": "/Williamson-Monthly-Sales-by-Source-11-04-26",
+      "destination": "/Williamson-Monthly-Sales-by-Source-11-12-26",
+      "permanent": false
+    },
+    {
+      "source": "/Williamson-Monthly-Sales-by-Source-11-04-26.html",
+      "destination": "/Williamson-Monthly-Sales-by-Source-11-12-26",
+      "permanent": false
+    },
+    {
+      "source": "/Williamson-Source-ZIP-Sales-11-04-26",
+      "destination": "/Williamson-Source-ZIP-Sales-11-12-26",
+      "permanent": false
+    },
+    {
+      "source": "/Williamson-Source-ZIP-Sales-11-04-26.html",
+      "destination": "/Williamson-Source-ZIP-Sales-11-12-26",
+      "permanent": false
+    },
+    {
+      "source": "/Williamson-ZIP-Sales-11-04-26.csv",
+      "destination": "/Williamson-ZIP-Sales-11-12-26.csv",
+      "permanent": false
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "X-Robots-Tag", "value": "noindex, nofollow" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
       ]
     },
     {
       "source": "/",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
       ]
     }
   ]
